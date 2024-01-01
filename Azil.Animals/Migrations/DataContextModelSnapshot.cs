@@ -36,9 +36,6 @@ namespace Azil.Animals.Migrations
                     b.Property<DateTime>("EntryDate")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<DateTime?>("ExitDate")
-                        .HasColumnType("timestamp with time zone");
-
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasColumnType("text");

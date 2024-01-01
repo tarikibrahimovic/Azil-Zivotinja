@@ -7,6 +7,5 @@
         public AnimalType AnimalType { get; set; } = AnimalType.Other;
         public string Name { get; set; } = string.Empty;
         public DateTime EntryDate { get; set; } = DateTime.UtcNow;
-        public DateTime? ExitDate { get; set; } = null;
     }
 }
